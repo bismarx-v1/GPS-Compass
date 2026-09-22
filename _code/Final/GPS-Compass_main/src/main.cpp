@@ -14,6 +14,8 @@
 #include "LED_MASK.h"
 #include "EEPROM.h"
 
+//Code edited with the help of AI 2026-03-05
+
 // --- Global Variables ---
 HardwareData sys; 
 Position target_position;
@@ -113,10 +115,11 @@ void handleSerialCommands() {
     if (incomingByte == '\n' || incomingByte == '\r') return;
 
     switch (incomingByte) {
+      // ADD 'g' to the active mode cases
       case 'm': case 'd': case 'p': case 'w': case 'g': case 'i': case 'c':
         mon.mode = incomingByte; 
         Serial.printf(">> Mode Set: [%c]\n", mon.mode);
-        mon.lastPrint = millis() - mon.INTERVAL; 
+        mon.lastPrint = millis() - mon.INTERVAL; // Force immediate print
         break;
 
       case 's':
@@ -135,6 +138,7 @@ void handleSerialCommands() {
   }
 }
 
+
 // --- Main Program ---
 void setup() {
   Serial.begin(115200);
@@ -148,7 +152,6 @@ void setup() {
   if (isnan(target_position.lat)) target_position.lat = 0.0f;
   if (isnan(target_position.lon)) target_position.lon = 0.0f;
   // -----------------------
-  
   // Pin Configuration
   pinMode(CLK_SR, OUTPUT);
   pinMode(SI_SR, OUTPUT);

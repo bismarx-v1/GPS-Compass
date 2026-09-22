@@ -8,8 +8,8 @@
         {
             "name": "PlatformIO",
             "includePath": [
-                "C:/Users/MenMe/Documents/GitHub/GPS-Compass/_code/Final/GPS-Compass_7seg/include",
-                "C:/Users/MenMe/Documents/GitHub/GPS-Compass/_code/Final/GPS-Compass_7seg/src",
+                "C:/Users/MenMe/Documents/GitHub/GPS-Compass/_code/_Final/GPS-Compass_7seg/include",
+                "C:/Users/MenMe/Documents/GitHub/GPS-Compass/_code/_Final/GPS-Compass_7seg/src",
                 "C:/Users/MenMe/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/include/newlib/platform_include",
                 "C:/Users/MenMe/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/include/freertos/include",
                 "C:/Users/MenMe/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/include/freertos/include/esp_additions/freertos",
@@ -247,8 +247,8 @@
             "browse": {
                 "limitSymbolsToIncludedHeaders": true,
                 "path": [
-                    "C:/Users/MenMe/Documents/GitHub/GPS-Compass/_code/Final/GPS-Compass_7seg/include",
-                    "C:/Users/MenMe/Documents/GitHub/GPS-Compass/_code/Final/GPS-Compass_7seg/src",
+                    "C:/Users/MenMe/Documents/GitHub/GPS-Compass/_code/_Final/GPS-Compass_7seg/include",
+                    "C:/Users/MenMe/Documents/GitHub/GPS-Compass/_code/_Final/GPS-Compass_7seg/src",
                     "C:/Users/MenMe/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/include/newlib/platform_include",
                     "C:/Users/MenMe/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/include/freertos/include",
                     "C:/Users/MenMe/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/include/freertos/include/esp_additions/freertos",

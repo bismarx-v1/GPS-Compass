@@ -8,8 +8,8 @@
         {
             "name": "PlatformIO",
             "includePath": [
-                "C:/Users/MenMe/Documents/GitHub/GPS-Compass/_code/Tests/GPS-Compass_I2C_scanner/include",
-                "C:/Users/MenMe/Documents/GitHub/GPS-Compass/_code/Tests/GPS-Compass_I2C_scanner/src",
+                "C:/Users/MenMe/Documents/GitHub/GPS-Compass/_code/_Tests/GPS-Compass_I2C_scanner/include",
+                "C:/Users/MenMe/Documents/GitHub/GPS-Compass/_code/_Tests/GPS-Compass_I2C_scanner/src",
                 "C:/Users/MenMe/.platformio/packages/framework-arduinoespressif32/libraries/Wire/src",
                 "C:/Users/MenMe/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/include/newlib/platform_include",
                 "C:/Users/MenMe/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/include/freertos/include",
@@ -247,8 +247,8 @@
             "browse": {
                 "limitSymbolsToIncludedHeaders": true,
                 "path": [
-                    "C:/Users/MenMe/Documents/GitHub/GPS-Compass/_code/Tests/GPS-Compass_I2C_scanner/include",
-                    "C:/Users/MenMe/Documents/GitHub/GPS-Compass/_code/Tests/GPS-Compass_I2C_scanner/src",
+                    "C:/Users/MenMe/Documents/GitHub/GPS-Compass/_code/_Tests/GPS-Compass_I2C_scanner/include",
+                    "C:/Users/MenMe/Documents/GitHub/GPS-Compass/_code/_Tests/GPS-Compass_I2C_scanner/src",
                     "C:/Users/MenMe/.platformio/packages/framework-arduinoespressif32/libraries/Wire/src",
                     "C:/Users/MenMe/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/include/newlib/platform_include",
                     "C:/Users/MenMe/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/include/freertos/include",

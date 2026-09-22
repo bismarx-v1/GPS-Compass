@@ -11501,7 +11501,7 @@
 		)
 		(uuid "cf318372-ba8d-4321-9cc0-7f601b60b34d")
 	)
-	(text "POWER MANAGMENT and SOURCES"
+	(text "POWER MANAGEMENT and SOURCES"
 		(exclude_from_sim no)
 		(at 27.305 24.765 0)
 		(effects
@@ -11653,6 +11653,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "23586606-d0c1-4c25-953e-604011fbfbec")
+	)
+	(junction
+		(at 185.42 234.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "25974def-0f76-4b5d-950f-c286fe72e259")
 	)
 	(junction
 		(at 406.4 236.22)
@@ -11895,12 +11901,6 @@
 		(uuid "c9fa0230-39ec-4cb0-b2de-b26554554728")
 	)
 	(junction
-		(at 185.42 234.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d0f137f7-a482-48a8-8a42-98c13812fda1")
-	)
-	(junction
 		(at 227.33 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12024,7 +12024,7 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 234.95) (xy 173.99 234.95)
+			(xy 179.07 234.95) (xy 176.53 234.95)
 		)
 		(stroke
 			(width 0)
@@ -14436,7 +14436,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 234.95) (xy 185.42 234.95)
+			(xy 184.15 234.95) (xy 185.42 234.95)
 		)
 		(stroke
 			(width 0)
@@ -63361,7 +63361,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:Jumper_2_Small_Open")
-		(at 180.34 234.95 0)
+		(at 181.61 234.95 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -63372,7 +63372,7 @@
 		(dnp no)
 		(uuid "4caa1772-7804-4745-9d56-4b84fd593646")
 		(property "Reference" "JP1"
-			(at 180.34 232.41 0)
+			(at 181.61 232.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -63382,7 +63382,7 @@
 			)
 		)
 		(property "Value" "Jumper_2_Small_Open"
-			(at 180.34 231.14 0)
+			(at 181.61 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63393,7 +63393,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 180.34 234.95 0)
+			(at 181.61 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63404,7 +63404,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180.34 234.95 0)
+			(at 181.61 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63415,7 +63415,7 @@
 			)
 		)
 		(property "Description" "Jumper, 2-pole, small symbol, open"
-			(at 180.34 234.95 0)
+			(at 181.61 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63426,7 +63426,7 @@
 			)
 		)
 		(property "Comment" ""
-			(at 180.34 234.95 0)
+			(at 181.61 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -70445,7 +70445,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 173.99 234.95 0)
+		(at 176.53 234.95 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -70456,7 +70456,7 @@
 		(dnp no)
 		(uuid "a3c7ce98-1bd5-4a2e-bbc5-3e6fff35ea32")
 		(property "Reference" "#PWR036"
-			(at 173.99 238.76 0)
+			(at 176.53 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -70467,7 +70467,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 174.625 231.14 0)
+			(at 177.165 231.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -70477,7 +70477,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 234.95 0)
+			(at 176.53 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -70488,7 +70488,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 234.95 0)
+			(at 176.53 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -70499,7 +70499,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 173.99 234.95 0)
+			(at 176.53 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
