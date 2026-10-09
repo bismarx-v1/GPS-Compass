@@ -984,7 +984,7 @@
         "uuid": "944f168e-b689-4be9-b5f1-4ef8c625b176"
       }
     ],
-    "used_designators": "SW5,#PWR124-130,C29,U10,TP15-27",
+    "used_designators": "SW5,#PWR124-130,C29-30,U10,TP15-27,R32-33",
     "variants": []
   },
   "sheets": [
